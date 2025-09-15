@@ -1,2 +1,2 @@
 ###  Activate Virtua Environment
- - .\.venv\Scripts\activate
+`.\.venv\Scripts\activate`
